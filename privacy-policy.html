@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy / Polityka Prywatności – My Pup (Mój psiak)</title>
+  <style>
+    :root {
+      --bg: #0F172A;
+      --card: #1E293B;
+      --border: #334155;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --primary: #3D5AFE;
+      --accent: #10B981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px;
+    }
+    .container { max-width: 840px; margin: 0 auto; }
+    header {
+      text-align: center;
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 { font-size: 26px; margin-bottom: 8px; }
+    .sub { color: var(--muted); font-size: 14px; }
+    .lang-btns { margin-top: 14px; display: flex; justify-content: center; gap: 10px; }
+    .lang-btn {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 8px 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 13px;
+    }
+    .lang-btn.active { background: var(--primary); border-color: var(--primary); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    h2 { font-size: 17px; color: #93C5FD; margin-bottom: 8px; }
+    p, li { font-size: 14.5px; color: #E2E8F0; margin-bottom: 8px; }
+    ul { padding-left: 20px; }
+    footer {
+      text-align: center;
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🐾 My Pup (Mój psiak) — Privacy Policy</h1>
+      <p class="sub">Package: com.seba7802.zywieniepsa • Last updated: December 2026</p>
+      <div class="lang-btns">
+        <button class="lang-btn active" id="btnEn" onclick="setLang('en')">🇬🇧 English</button>
+        <button class="lang-btn" id="btnPl" onclick="setLang('pl')">🇵🇱 Polski</button>
+      </div>
+    </header>
+
+    <div id="secEn">
+      <div class="card">
+        <h2>1. General Information</h2>
+        <p>This Privacy Policy applies to the mobile application <strong>My Pup (Mój psiak)</strong> (package: <code>com.seba7802.zywieniepsa</code>). We respect your privacy and do not require user registration or personal accounts.</p>
+      </div>
+      <div class="card">
+        <h2>2. Data Stored Locally on Your Device</h2>
+        <p>Your dog’s profile (name, breed, age, weight), calendar reminders, health diary entries, stool logs, and theme/language preferences are stored <strong>exclusively locally on your device</strong> using <code>AsyncStorage</code>. We do not collect or store this data on external servers.</p>
+      </div>
+      <div class="card">
+        <h2>3. Photos &amp; Gallery Access</h2>
+        <p>If you choose to set a custom photo of your dog for the profile and printable Medical Card, the app requests gallery/camera access. Your selected photo stays locally on your device and is never uploaded to our servers.</p>
+      </div>
+      <div class="card">
+        <h2>4. Virtual AI Vet Advisor &amp; Food Analyzer</h2>
+        <p>When you use the optional AI Vet Advisor or Food Ingredient Analyzer, your question and non-identifying context (breed, age, weight) are sent to the Google Gemini API solely to generate an educational response. Responses are for informational purposes only and do not replace professional veterinary care.</p>
+      </div>
+      <div class="card">
+        <h2>5. Advertising (Google AdMob) &amp; Consent</h2>
+        <p>The free version of the app uses <strong>Google AdMob</strong> to display optional rewarded video ads. Google AdMob may use the device Advertising ID (<code>AD_ID</code>) and diagnostic data in accordance with Google’s Privacy Policy and EU/EEA GDPR consent (Google UMP). You can remove all ads permanently by purchasing the optional PRO Pass.</p>
+      </div>
+      <div class="card">
+        <h2>6. In-App Purchases (Google Play &amp; RevenueCat)</h2>
+        <p>Optional one-time PRO Pass purchases are processed securely through <strong>Google Play Billing</strong> and verified via <strong>RevenueCat</strong> using anonymous app user identifiers. We do not have access to your credit card or payment details.</p>
+      </div>
+      <div class="card">
+        <h2>7. Children’s Privacy</h2>
+        <p>The application is intended for adult dog owners and is not directed at children under the age of 13.</p>
+      </div>
+      <div class="card">
+        <h2>8. Contact</h2>
+        <p>If you have any questions about this Privacy Policy or data deletion (uninstalling the app deletes all local data), please contact the developer via the Google Play Store listing page.</p>
+      </div>
+    </div>
+
+    <div id="secPl" style="display: none;">
+      <div class="card">
+        <h2>1. Informacje ogólne</h2>
+        <p>Niniejsza Polityka Prywatności dotyczy aplikacji mobilnej <strong>Mój psiak (My Pup)</strong> (pakiet: <code>com.seba7802.zywieniepsa</code>). Szanujemy Twoją prywatność — aplikacja nie wymaga zakładania konta ani logowania.</p>
+      </div>
+      <div class="card">
+        <h2>2. Dane zapisywane lokalnie na urządzeniu</h2>
+        <p>Profil Twojego psa (imię, rasa, wiek, waga), przypomnienia w kalendarzu, wpisy w dzienniku zdrowia oraz ustawienia motywu i języka są przechowywane <strong>wyłącznie lokalnie na Twoim telefonie</strong> (<code>AsyncStorage</code>). Nie zbieramy i nie przechowujemy tych danych na naszych serwerach.</p>
+      </div>
+      <div class="card">
+        <h2>3. Zdjęcia i dostęp do galerii</h2>
+        <p>Jeśli zdecydujesz się dodać własne zdjęcie psa do profilu i Karty Medycznej, aplikacja poprosi o dostęp do galerii lub aparatu. Zdjęcie pozostaje wyłącznie na Twoim urządzeniu.</p>
+      </div>
+      <div class="card">
+        <h2>4. Wirtualny Doradca AI i Analizator Składu</h2>
+        <p>Podczas korzystania z Doradcy AI lub Analizatora Składu Karmy treść pytania oraz podstawowe parametry psa (rasa, wiek, waga — bez danych osobowych) są przesyłane do usługi Google Gemini API wyłącznie w celu wygenerowania odpowiedzi edukacyjnej. Porady mają charakter informacyjny i nie zastępują wizyty u lekarza weterynarii.</p>
+      </div>
+      <div class="card">
+        <h2>5. Reklamy (Google AdMob) i zgoda RODO</h2>
+        <p>Darmowa wersja aplikacji korzysta z sieci reklamowej <strong>Google AdMob</strong> (opcjonalne reklamy wideo z nagrodą). Google AdMob może wykorzystywać identyfikator reklamowy urządzenia (<code>AD_ID</code>) oraz dane diagnostyczne zgodnie z polityką prywatności Google i formularzem zgody RODO (Google UMP). Zakup jednorazowego Pakietu PRO całkowicie wyłącza reklamy.</p>
+      </div>
+      <div class="card">
+        <h2>6. Płatności w aplikacji (Google Play i RevenueCat)</h2>
+        <p>Opcjonalny jednorazowy zakup Pakietu PRO jest obsługiwany bezpiecznie przez <strong>Google Play Billing</strong> oraz weryfikowany przez <strong>RevenueCat</strong> na podstawie anonimowego identyfikatora. Nie mamy dostępu do Twoich danych płatniczych.</p>
+      </div>
+      <div class="card">
+        <h2>7. Prywatność dzieci</h2>
+        <p>Aplikacja jest przeznaczona dla pełnoletnich opiekunów psów i nie jest kierowana do dzieci poniżej 13. roku życia.</p>
+      </div>
+      <div class="card">
+        <h2>8. Kontakt i usuwanie danych</h2>
+        <p>Odinstalowanie aplikacji trwale usuwa wszystkie dane zapisane lokalnie na urządzeniu. W sprawach dotyczących prywatności skontaktuj się z deweloperem poprzez formularz na stronie aplikacji w Sklepie Google Play.</p>
+      </div>
+    </div>
+
+    <footer>
+      © 2026 My Pup / Mój psiak • com.seba7802.zywieniepsa
+    </footer>
+  </div>
+
+  <script>
+    function setLang(l) {
+      document.getElementById('secEn').style.display = l === 'en' ? 'block' : 'none';
+      document.getElementById('secPl').style.display = l === 'pl' ? 'block' : 'none';
+      document.getElementById('btnEn').classList.toggle('active', l === 'en');
+      document.getElementById('btnPl').classList.toggle('active', l === 'pl');
+    }
+  </script>
+</body>
+</html>
